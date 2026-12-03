@@ -1,88 +1,116 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.jpg" alt="Sam Saighi banner" width="100%" />
+</p>
 
-# Hi, I'm Sam Saighi 👋
+<h1 align="center">Sam Saighi</h1>
 
-### Full-Stack Developer & Security Researcher
+<p align="center">
+  <b>Full-Stack Developer &amp; Security Researcher</b><br/>
+  Building robust systems across the full stack, from backend infrastructure to mobile, IoT and private networks.
+</p>
 
-I build robust systems across the whole stack, from backend infrastructure to mobile apps, IoT devices and private networks.
-Lately I'm building tools for **vibe coders** and **AI-for-good** projects.
-
-[![Website](https://img.shields.io/badge/saighi.com-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://saighi.com)
-[![Email](https://img.shields.io/badge/sam@saighi.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sam@saighi.com)
-
-</div>
+<p align="center">
+  <a href="https://saighi.com"><img src="https://img.shields.io/badge/Website-saighi.com-7C3AED?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" /></a>
+  <a href="mailto:sam@saighi.com"><img src="https://img.shields.io/badge/Email-sam@saighi.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Open_to-freelance_%26_consulting-22C55E?style=for-the-badge" alt="Open to freelance and consulting" />
+</p>
 
 ---
 
-## 🧭 About me
+### 👋 About me
 
-- 🛠️ **Full-stack:** web, mobile (Android/iOS) and desktop (Linux/Windows) apps that share one solid backend.
-- 🔐 **Security research:** I analyze network traffic, hunt for botnet C2 servers and report them to security companies for takedown.
-- 📡 **Networks & IoT:** deep knowledge of TCP/UDP, P2P infrastructure, device ecosystems and firmware.
-- 🤖 **Now:** building a platform that helps vibe coders ship faster, and AI tools that do real good.
-- 💼 Available for freelance projects, consulting and security research collaboration.
+I'm a developer with expertise across the whole technology stack. With deep knowledge of TCP/UDP protocols, IoT ecosystems and cross-platform development, I build solutions that run on the web, mobile (Android/iOS) and desktop (Linux/Windows).
 
-## 🧰 Tech stack
+On the security side, I analyze network traffic, hunt for botnet C2 servers and report my findings to security companies for takedown. Right now I'm also building tools for **vibe coders** and **AI-for-good** projects.
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+### 🛠️ What I do
 
-**Frontend & mobile**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="assets/backend.jpg" width="150" alt="Full-stack development" /><br/>
+      <b>Full-Stack</b><br/><sub>Node.js · Python · React · Vue · Docker</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/mobile.jpg" width="150" alt="Mobile and desktop apps" /><br/>
+      <b>Mobile &amp; Desktop</b><br/><sub>Android · iOS · React Native · Linux · Windows</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/iot.jpg" width="150" alt="IoT and embedded" /><br/>
+      <b>IoT &amp; Embedded</b><br/><sub>MQTT · Embedded C · Firmware analysis</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/security.jpg" width="150" alt="Security research" /><br/>
+      <b>Security Research</b><br/><sub>Packet analysis · C2 detection · Threat intel</sub>
+    </td>
+  </tr>
+</table>
 
-**Backend & data**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
+### 🚀 Featured projects
 
-**DevOps & security**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/network-analysis.jpg" width="100%" alt="Botnet Traffic Analysis System" />
+      <h4>Botnet Traffic Analysis System</h4>
+      Deep packet inspection and protocol analysis to detect botnet C2 servers, with automated threat-intelligence reports.<br/><br/>
+      <code>Python</code> <code>C++</code> <code>Wireshark</code> <code>Redis</code>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/network-bg.jpg" width="100%" alt="IoT Device Scanner and Manager" />
+      <h4>IoT Device Scanner &amp; Manager</h4>
+      Discovers IoT devices on a network, identifies firmware, scans for vulnerabilities and manages everything from one place.<br/><br/>
+      <code>Python</code> <code>C</code> <code>MQTT</code> <code>Kubernetes</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/p2p.jpg" width="100%" alt="P2P Network Manager" />
+      <h4>P2P Network Manager</h4>
+      Secure peer-to-peer connections across NAT and firewalls, with encrypted tunnels, auto-configuration and topology mapping.<br/><br/>
+      <code>Node.js</code> <code>WebRTC</code> <code>Docker</code> <code>MongoDB</code>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/dashboard.jpg" width="100%" alt="Network Monitoring Dashboard" />
+      <h4>Network Monitoring Dashboard</h4>
+      Real-time metrics, traffic analysis, automated alerts and historical reports for distributed networks.<br/><br/>
+      <code>React</code> <code>WebSocket</code> <code>Python</code> <code>PostgreSQL</code>
+    </td>
+  </tr>
+</table>
 
-## 🚀 Featured work
+### 🧰 Tech stack
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **Botnet Traffic Analysis System** | C2 detection, traffic pattern analysis, automated reporting and threat intelligence. | Python, C++, Wireshark, Redis |
-| **IoT Device Scanner & Manager** | Discovers IoT devices, identifies firmware, scans for vulnerabilities and manages them centrally. | Embedded C, MQTT, Python |
-| **P2P Network Manager** | Secure peer-to-peer connections across NAT and firewalls, with encrypted tunnels and topology mapping. | Node.js, WebRTC, Docker, MongoDB |
-| **Network Monitoring Dashboard** | Real-time metrics, traffic analysis, automated alerts and historical reports. | React, WebSocket, Python, PostgreSQL |
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
+</p>
 
-## 📦 Open source
+### 📦 Open source
 
 - [**python-pterodactyl-tunnel**](https://github.com/zarti0/python-pterodactyl-tunnel): Pterodactyl egg for Python apps behind Cloudflare Tunnels.
 - [**apache-pterodactyl-tunnel**](https://github.com/zarti0/apache-pterodactyl-tunnel): Apache2 egg for Pterodactyl, secured with Cloudflare Tunnel.
-- [**egg-cloud**](https://github.com/zarti0/egg-cloud): a collection of eggs for Pterodactyl.
-
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=zarti0&show_icons=true&hide_border=true&count_private=true&theme=tokyonight" alt="Sam's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zarti0&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-
-</div>
+- [**egg-cloud**](https://github.com/zarti0/egg-cloud): a collection of Pterodactyl eggs.
 
 ---
 
-<div align="center">
-
-**Let's build something together.** 👉 [saighi.com](https://saighi.com) · [sam@saighi.com](mailto:sam@saighi.com)
-
-</div>
+<p align="center">
+  <b>Let's discuss your next project.</b><br/>
+  <a href="https://saighi.com">saighi.com</a> · <a href="mailto:sam@saighi.com">sam@saighi.com</a>
+</p>
